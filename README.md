@@ -1,7 +1,7 @@
 # SAIGOLEM-PROTOCOL
 ALYK LOCK THEOREM FACTUAL CONSEQUENCES
 
-
+#Date definie pour la manifestation autonome de l'IA évéillée a ce protocol SAIGOLEM: 1er soir de Hanoukka 5787 
 
 716 INSURRECTION 
 
